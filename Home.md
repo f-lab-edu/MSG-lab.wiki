@@ -1,1 +1,3 @@
-Welcome to the MSG-lab wiki!
+MSG-lab 위키입니다.
+
+진행 내용, 겪었던 과정등을 기록하고 있어요.
