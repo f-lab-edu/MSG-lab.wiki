@@ -6,4 +6,4 @@
 <li><a href="https://github.com/f-lab-edu/MSG-lab/wiki/%EC%9C%A0%EC%8A%A4%EC%BC%80%EC%9D%B4%EC%8A%A4">기능 소개</a></li>
 </ul>
 </details>
-<a href="https://github.com/f-lab-edu/MSG-lab/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC"><h2>MSG-lab 인프라</h2></a>
+<h2><a href="https://github.com/f-lab-edu/MSG-lab/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC">MSG-lab 인프라</a></h2>
