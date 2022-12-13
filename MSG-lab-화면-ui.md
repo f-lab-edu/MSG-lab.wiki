@@ -4,3 +4,4 @@
 
 <img src="https://user-images.githubusercontent.com/46879264/207231754-cf4782e4-a1bd-469f-a5cb-2c3e507032ea.png" width=300 height=450 />
 
+전송할 push-message 작성화면과 push-message를 전송받은 유저의 화면입니다.
