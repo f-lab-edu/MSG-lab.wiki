@@ -1,1 +1,1 @@
-<h1>Home</h1>
+<h1><a href="https://github.com/f-lab-edu/MSG-lab/wiki">Home</a></h1>
