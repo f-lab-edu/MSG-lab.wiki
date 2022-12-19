@@ -10,7 +10,31 @@ Q: "그럼 embedded 디비인지 아닌지는 어떻게 알지?"
 
 A: connection type으로 구분한다네요. `hsqldb`, `h2`, `derby` 요거 3개면 embedded라고 판단합니다.
 
+각 옵션들의 동작은 아래와 같습니다.
+
+none
+No action will be performed.
+
+create-only
+Database creation will be generated.
+
+drop
+Database dropping will be generated.
+
+create
+Database dropping will be generated followed by database creation.
+
+create-drop
+Drop the schema and recreate it on SessionFactory startup. Additionally, drop the schema on SessionFactory shutdown.
+
+validate
+Validate the database schema
+
+update
+Update the database schema
+
 p.s.
+
 import.sql이라는 시작할때 실행되는 친구 만들 수 있다고 합니다.(아주 유용👍)
 
 참고 문헌
