@@ -12,25 +12,25 @@ A: connection type으로 구분한다네요. `hsqldb`, `h2`, `derby` 요거 3개
 
 각 옵션들의 동작은 아래와 같습니다.
 
-none
+none:
 No action will be performed.
 
-create-only
+create-only:
 Database creation will be generated.
 
-drop
+drop:
 Database dropping will be generated.
 
-create
+create:
 Database dropping will be generated followed by database creation.
 
-create-drop
+create-drop:
 Drop the schema and recreate it on SessionFactory startup. Additionally, drop the schema on SessionFactory shutdown.
 
-validate
+validate:
 Validate the database schema
 
-update
+update:
 Update the database schema
 
 p.s.
