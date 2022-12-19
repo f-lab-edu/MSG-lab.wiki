@@ -1,0 +1,20 @@
+하이버테이트가 제공하는 기능이라고 합니다.
+
+`none`, `validate`, `update`, `create-drop` 이렇게 3가지 옵션이 있습니다.
+
+설정을 따로해주지 않으면 default 값이 할당된다고 합니다.
+
+요건 디비가 embedded이면 `create-drop`이고, 아니면 `none`입니다.
+
+Q: "그럼 embedded 디비인지 아닌지는 어떻게 알지?"
+
+A: connection type으로 구분한다네요. `hsqldb`, `h2`, `derby` 요거 3개면 embedded라고 판단합니다.
+
+p.s.
+import.sql이라는 시작할때 실행되는 친구 만들 수 있다고 합니다.(아주 유용👍)
+
+참고 문헌
+
+[59. Database initialization](https://docs.spring.io/spring-boot/docs/1.1.0.M1/reference/html/howto-database-initialization.html)
+
+[Automatic schema generation](https://docs.jboss.org/hibernate/orm/5.2/userguide/html_single/Hibernate_User_Guide.html#configurations-hbmddl)
