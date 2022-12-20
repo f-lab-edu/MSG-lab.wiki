@@ -13,16 +13,16 @@ A: connection type으로 구분한다네요. `hsqldb`, `h2`, `derby` 요거 3개
 각 옵션들의 동작은 아래와 같습니다.
 
 none:
-No action will be performed.
+No action will be performed. 인스턴스를 띄웠을때, 이미 데이터베이스가 운영중인 상황에서 사용
 
 create-only:
-Database creation will be generated.
+Database creation will be generated. 로컬에서 테스트시 사용, 인메모리 디비라 디비 생명주기가 앱이랑 동일할때 사용
 
 drop:
-Database dropping will be generated.
+Database dropping will be generated. 사용한적 없음
 
 create:
-Database dropping will be generated followed by database creation.
+Database dropping will be generated followed by database creation. 로컬에서 테스트시 사용, 테스트용 디비 서버 있으면 사용
 
 create-drop:
 Drop the schema and recreate it on SessionFactory startup. Additionally, drop the schema on SessionFactory shutdown.
