@@ -45,7 +45,7 @@ Update the database schema
 
 p.s. import.sql이라는 시작할때 실행되는 친구 만들 수 있다고 합니다.(아주 유용👍)
 
-참고 문헌
+### 참고 문헌
 
 [59. Database initialization](https://docs.spring.io/spring-boot/docs/1.1.0.M1/reference/html/howto-database-initialization.html)
 
