@@ -12,4 +12,13 @@ jar로 어플리케이션을 실행하고 부하 테스트를 진행하니 tps�
 
 **-XX:TieredStopAtLevel=1**: 이게 tps에 영향을 주었다. 클라이언트 옵션으로 컴파일, [tiered compildation in jvm](https://www.baeldung.com/jvm-tiered-compilation)
 
+4가지 단계가 있는데 각각 아래와 같다.(1,2,3은 c1 compiler)
+
+1. 인터프리터만 수행
+2. 부분 컴파일
+3. 전체 컴파일
+4. c2 compiler 사용, 애는 어떤 코드가 얼마나 자주 실행하는지를 기억해서 자주 실행되는 코드는 캐싱
+
 (관련 토스 slash22 [영상](https://youtu.be/w4fWgLgop5U))
+
+-noverify: 클래스 로딩시 validation 수행을 하지 않는 옵션, 클래스 validation은 원래 엄청 느린 작업이라 클래스 로더가 트리구조를 갖게 된 이유기도 하죠.
