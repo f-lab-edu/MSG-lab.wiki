@@ -25,3 +25,10 @@ jar로 어플리케이션을 실행하고 부하 테스트를 진행하니 tps�
 
 Dspring.output.ansi.enabled=always: 아래처럼 콘솔 출력에 색칠해줌
 <img src="https://cdn.inflearn.com/public/files/posts/25fe0141-c73a-4e93-b30c-e75c12fc5100/160646412.jpg">
+
+-Dcom.sun.management.jmxremote -Dspring.jmx.enabled=true: jmx라는 기능을 사용할 수 있게 하는 옵션이라고 합니다.
+
+이를 통해 jconsole을 통해 다양한 조사를 할 수 있는 것 같습니다. [링크](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=pcmola&logNo=222061574743)
+
+Dspring.liveBeansView.mbeanDomain: liverBeanView 옵션
+
