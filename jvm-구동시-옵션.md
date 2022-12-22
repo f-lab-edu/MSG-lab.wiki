@@ -12,7 +12,7 @@ jar로 어플리케이션을 실행하고 부하 테스트를 진행하니 tps�
 
 **-XX:TieredStopAtLevel=1**: 이게 tps에 영향을 주었다. 클라이언트 옵션으로 컴파일, [tiered compildation in jvm](https://www.baeldung.com/jvm-tiered-compilation)
 
-4가지 단계가 있는데 각각 아래와 같다.(1,2,3은 c1 compiler)
+4가지 단계가 있는데 각각 아래와 같다.(1,2,3은 c1 compiler), [jit compiler](https://kotlinworld.com/307#:~:text=%EC%8B%A4%EC%A0%9C%EB%A1%9C%20JVM%EC%9D%98%20JIT%20%EC%BB%B4%ED%8C%8C%EC%9D%BC%EB%9F%AC,%ED%95%98%EB%8A%94%20%EA%B3%BC%EC%A0%95%EC%9D%84%20%EC%88%98%ED%96%89%ED%95%9C%EB%8B%A4.)
 
 1. 인터프리터만 수행
 2. 부분 컴파일
