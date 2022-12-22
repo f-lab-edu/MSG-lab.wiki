@@ -22,3 +22,6 @@ jar로 어플리케이션을 실행하고 부하 테스트를 진행하니 tps�
 (관련 토스 slash22 [영상](https://youtu.be/w4fWgLgop5U))
 
 -noverify: 클래스 로딩시 validation 수행을 하지 않는 옵션, 클래스 validation은 원래 엄청 느린 작업이라 클래스 로더가 트리구조를 갖게 된 이유기도 하죠.
+
+Dspring.output.ansi.enabled=always: 아래처럼 콘솔 출력에 색칠해줌
+<img src="https://cdn.inflearn.com/public/files/posts/25fe0141-c73a-4e93-b30c-e75c12fc5100/160646412.jpg">
