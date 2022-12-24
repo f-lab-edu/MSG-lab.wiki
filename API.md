@@ -19,7 +19,7 @@ Content-Type: application/json; charset=utf-8;
   "to": "/topics/news",
   "notification": {
     "title": "Breaking News",
-    "body": "asdad"
+    "body": "My name is foo"
   }
 }
 ```
