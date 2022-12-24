@@ -30,3 +30,7 @@ Content-Type: application/json; charset=utf-8;
 - `notification`의 `title`은 필수값입니다.
 - `topic`을 구독중인 유저에게 전송됩니다.
 - `to`의 기본값은 `/topics/general`입니다.
+
+### 제한 사항
+
+TPS는 50입니다.
