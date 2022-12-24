@@ -29,4 +29,4 @@ Content-Type: application/json; charset=utf-8;
 - Content-Type은 application/json입니다.
 - notification의 title은 필수값입니다.
 - topic을 구독중인 유저에게만 전송됩니다.
-- to의 입력값이 비워져있으면, default 주제로 전송됩니다.
+- to의 입력값이 비워져있으면, /topics/general입니다.
