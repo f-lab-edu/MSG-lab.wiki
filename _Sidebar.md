@@ -15,7 +15,7 @@
 <summary><h2>우테코 따라잡기</h2></summary>
 <ul>
 <li><h3><a href="https://github.com/f-lab-edu/MSG-lab/wiki/%EC%9A%B0%ED%85%8C%EC%BD%94-%EB%94%B0%EB%9D%BC%EC%9E%A1%EA%B8%B0-1%EC%B0%A8">1차 문제지</a></h3></li>
-<li><h3><a href="https://buevonhun.tistory.com/124">1차 답안지</a></h3></li>
+<li><h3><a href="https://buevonhun.tistory.com/124">1차 답안지 by 최적화</a></h3></li>
 </ul>
 </details>
 <details>
