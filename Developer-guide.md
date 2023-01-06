@@ -66,3 +66,6 @@ for loop 대신 stream을 사용하세요.
 ### Consider of making require, check method
 
 반복적인 검증코드 대신, 코틀린의 require, check 메소드 등을 직접 만들어 사용하세요.
+
+참고문헌
+[아르메리아](https://armeria.dev/community/developer-guide#developer-guide)
