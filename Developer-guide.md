@@ -1,0 +1,68 @@
+### Always make the build pass
+
+`./gradlew build` 명령어가 항상 성공해야 합니다.
+
+### Add Javadoc
+
+모든 public 클래스/메소드는 javadoc이 있어야 합니다.
+
+### Check the warnings
+
+모든 경고 문구를 처리해야 합니다. false positive 케이스에는 `@SuppressWarnings`를 사용하세요.
+
+### Use lombok
+
+반복적인 코드 생산을 방지해야 합니다.
+`@NoArgsConstructor`, `@AllArgsConstructor`, `@Getter`, `@FieldNameConstants` 등을 사용하세요.
+
+### Use enum
+
+상수에는 enum을 사용하세요.
+
+### Use stream
+
+for loop 대신 stream을 사용하세요.
+
+### Use meaningful name
+
+의미있는 이름을 사용해서 명명해주세요.
+
+### Consider Using static instance
+
+반복적으로 상용되는 상태값이 없는 인스턴스는 static 생성을 고려해 주세요.
+
+### Class name alway start with upper-case
+
+클래스 이름은 항상 대문자로 시작합니다.
+
+### Method name alway start with lower-case
+
+메소드 이름은 항상 소문자로 시작합니다.
+
+### Use Camel case
+
+카멜 케이스 명명법을 사용하세요.
+
+### Use builder
+
+생성자 대신 빌더 패턴을 사용해주세요.
+
+### Use dto
+
+파라미터 인수가 너무 많으면 dto를 사용하세요.
+
+### Use upper-case & snake case in constant
+
+상수는 모두 대문자로 명명하고, 스네이크 케이스를 사용합니다.
+
+### Make the test hard-coded
+
+테스트는 하드코딩으로 검증합니다. 언제나 성공하는 테스트 케이스는 만들지 않습니다.
+
+### Use AOP
+
+메인 로직과 관련없는 관심사는 분리합니다.
+
+### Consider of making require, check method
+
+반복적인 검증코드 대신, 코틀린의 require, check 메소드 등을 직접 만들어 사용하세요.
