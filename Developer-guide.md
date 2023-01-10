@@ -94,6 +94,7 @@ PR을 잘 설명하기 위해서는 아래의 내용을 포함해 주세요.
 
 아래는 잘 작성된 PR 예시입니다.
 - [#25](https://github.com/f-lab-edu/MSG-lab/pull/25)
+- [#20](https://github.com/f-lab-edu/MSG-lab/pull/20)
 
 참고문헌
 [아르메리아](https://armeria.dev/community/developer-guide#developer-guide)
