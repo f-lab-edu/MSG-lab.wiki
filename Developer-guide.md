@@ -79,6 +79,9 @@ for loop 대신 stream을 사용하세요.
 - as-is, to-be 형식으로 변경하고 싶은 내용을 보여주세요.
 - 이 이슈가 다루고 있는 문제 상황이 언급된 코멘트 등을 링크로 남겨주세요.
 
+아래는 잘 작성된 이슈의 예시입니다.
+- [#53](https://github.com/f-lab-edu/MSG-lab/issues/53)
+
 ### How to write pull request description
 
 좋은 PR 설명은 리뷰어와 리뷰이에게 "**문맥**"과 "**의도**"를 보여주어 원활한 의사소통을 도와줍니다.(+ 릴리즈 노트 작성에도 좋습니다.)
