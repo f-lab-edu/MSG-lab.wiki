@@ -79,7 +79,7 @@ for loop 대신 stream을 사용하세요.
 - as-is, to-be 형식으로 변경하고 싶은 내용을 보여주세요.
 - 이 이슈가 다루고 있는 문제 상황이 언급된 코멘트 등을 링크로 남겨주세요.
 
-아래는 잘 작성된 이슈의 예시입니다.
+아래는 잘 작성된 이슈 예시입니다.
 - [#53](https://github.com/f-lab-edu/MSG-lab/issues/53)
 - [#46](https://github.com/f-lab-edu/MSG-lab/issues/46)
 
@@ -91,6 +91,9 @@ PR을 잘 설명하기 위해서는 아래의 내용을 포함해 주세요.
 - 어떤 이슈를 해결하는지 설명해주세요.
 - 코드를 왜 수정했는지 알려주세요.
 - 이 결과 어떤 기능을 사용할 수 있는지 알려주세요.
+
+아래는 잘 작성된 PR 예시입니다.
+- [#25](https://github.com/f-lab-edu/MSG-lab/pull/25)
 
 참고문헌
 [아르메리아](https://armeria.dev/community/developer-guide#developer-guide)
