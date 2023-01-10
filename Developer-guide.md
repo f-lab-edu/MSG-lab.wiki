@@ -81,6 +81,7 @@ for loop 대신 stream을 사용하세요.
 
 아래는 잘 작성된 이슈의 예시입니다.
 - [#53](https://github.com/f-lab-edu/MSG-lab/issues/53)
+- [#46](https://github.com/f-lab-edu/MSG-lab/issues/46)
 
 ### How to write pull request description
 
