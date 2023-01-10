@@ -67,5 +67,17 @@ for loop 대신 stream을 사용하세요.
 
 반복적인 검증코드 대신, 코틀린의 require, check 메소드 등을 직접 만들어 사용하세요.
 
+### How to write issue description
+
+문제 상황을 설명해 주세요.
+
+이슈가 해결되었을때의 결과를 설명해주세요.
+
+as-is, to-be 형식으로 변경하고 싶은 내용을 보여주세요.
+
+이 이슈가 다루고 있는 문제 상황이 언급된 코멘트 등을 링크로 남겨주세요.
+
+### How to write pull request description
+
 참고문헌
 [아르메리아](https://armeria.dev/community/developer-guide#developer-guide)
