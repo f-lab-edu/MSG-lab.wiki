@@ -81,7 +81,7 @@ for loop 대신 stream을 사용하세요.
 
 ### How to write pull request description
 
-
+e.g. [아르메리아의 릴리즈 노트](https://armeria.dev/release-notes/1.21.0/#-thank-you)
 
 참고문헌
 [아르메리아](https://armeria.dev/community/developer-guide#developer-guide)
