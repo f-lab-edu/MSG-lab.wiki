@@ -81,13 +81,16 @@ for loop 대신 stream을 사용하세요.
 
 ### How to write pull request description
 
-좋은 PR 설명은 리뷰어와 리뷰이에게 "**문맥**"과 "**의도**"를 보여주어 원활한 의사소통을 도와줍니다.
+좋은 PR 설명은 리뷰어와 리뷰이에게 "**문맥**"과 "**의도**"를 보여주어 원활한 의사소통을 도와줍니다.(+ 릴리즈 노트 작성에도 좋습니다.)
 
-
-
-<img width="866" alt="Screenshot 2023-01-10 at 10 06 33 AM" src="https://user-images.githubusercontent.com/46879264/211439095-a782ff68-55c9-438f-8c86-50010f3447ff.png">
-
-_[저의 컨트리뷰션이 포함된 아르메리아의 릴리즈 노트입니다.](https://armeria.dev/release-notes/1.21.0/#-thank-you)_
+PR을 잘 설명하기 위해서는 아래의 내용을 포함해 주세요.
+- 어떤 이슈를 해결하는지 설명해주세요.
+- 코드를 왜 수정했는지 알려주세요.
+- 이 결과 어떤 기능을 사용할 수 있는지 알려주세요.
 
 참고문헌
 [아르메리아](https://armeria.dev/community/developer-guide#developer-guide)
+
+<img width="600" height="300" alt="Screenshot 2023-01-10 at 10 06 33 AM" src="https://user-images.githubusercontent.com/46879264/211439095-a782ff68-55c9-438f-8c86-50010f3447ff.png">
+
+_[저의 컨트리뷰션이 포함된 아르메리아의 릴리즈 노트입니다.](https://armeria.dev/release-notes/1.21.0/#-thank-you)_
