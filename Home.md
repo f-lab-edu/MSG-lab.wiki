@@ -20,7 +20,7 @@ MSG-Lab은 원하는 주제로 즉시 알림을 보내는 서비스를 제공하
 <br>
 <img src="https://www.oracle.com/a/ocom/img/rc24-duke-java-mascot.jpg" width="200" height="200">
 <img src="https://raw.githubusercontent.com/mockito/mockito/main/src/javadoc/org/mockito/logo.png" width="200" height="200">
-<img src="https://avatars.githubusercontent.com/u/96669?s=280&v=4" width="200" height="200">
+<img src="https://coralogix.com/wp-content/uploads/2022/06/RabbitMQ-1000X1000.svg" width="200" height="200">
 
 오른쪽에 위치한 사이드바에서 보고 싶은 내용을 확인할 수 있어요.
 
