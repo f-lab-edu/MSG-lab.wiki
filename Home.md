@@ -1,6 +1,6 @@
 # 안녕하세요. MSG-Lab 위키입니다.
 
-<img src="https://user-images.githubusercontent.com/46879264/211739853-f42a289d-5bc7-476e-9779-539eb9c06671.jpg" width="900" height="500">
+<img src="https://user-images.githubusercontent.com/46879264/211747228-f6a49ef7-aee0-49ff-a4b9-c975f6eec57b.jpeg" width="900" height="650">
 
 MSG-Lab은 원하는 주제로 즉시 알림을 보내는 서비스를 제공하는 프로젝트입니다.
 
