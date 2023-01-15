@@ -1,4 +1,4 @@
-
+아래처럼 내가 만든 어드바이스를 등록해서 테스트할 수 있다.
 ```java
 MockMvcBuilders.standaloneSetup(new YourController()).setControllerAdvice(YourContorollerAdvice.class)`
                 `.build();
