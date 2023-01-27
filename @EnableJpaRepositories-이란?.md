@@ -10,7 +10,9 @@ JpaRepository를 상속받으면 Repository 어노테이션을 붙이지 않아�
 
 하지만 Indexed 어노테이션은 그냥 인덱싱을 해주는 거였다. 빈 등록이랑은 상관없었다.
 
-EnableJpaRepositories 어노테이션이 자동으로 빈으로 등록하는 로직과 연관이 있었는데...
+EnableJpaRepositories 어노테이션이 자동으로 빈으로 등록하는 로직과 연관이 있었다.
+
+이걸 사용하면 JpaRepositoriesRegistrar 이 클래스가 GenericBeanDefinition 이런 정보를 활용해 빈으로 등록해준다.
 
 참고 문헌
 
