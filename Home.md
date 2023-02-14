@@ -6,7 +6,7 @@ MSG-Lab은 원하는 주제로 즉시 알림을 보내는 서비스를 제공하
 
 ## 사용한 기술
 
-<img src="https://spring.io/images/projects/spring-boot-7f2e24fb962501672cc91ccd285ed2ba.svg" width="200" height="200">
+<img src="https://dz2cdn1.dzone.com/storage/temp/12434118-spring-boot-logo.png" width="200" height="200">
 <img src="https://www.docker.com/wp-content/uploads/2022/03/vertical-logo-monochromatic.png" width="200" height="200">
 <img src="https://cncf-branding.netlify.app/img/projects/prometheus/icon/color/prometheus-icon-color.png" width="200" height="200">
 <img src="https://grafana.com/static/img/about/grafana_logo_swirl_fullcolor.jpg" width="200" height="200">
