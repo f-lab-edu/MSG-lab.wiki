@@ -49,7 +49,7 @@
 <li><h3><a href="https://github.com/f-lab-edu/MSG-lab/wiki/2%EC%9B%94-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">2월 3주차</a></h3></li>
 </ul>
 <ul>
-<li><h3><a href="https://github.com/f-lab-edu/MSG-lab/wiki/2%EC%9B%94-4%EC%A3%BC%EC%B0%A8">2월 4주차</a></h3></li>
+<li><h3><a href="https://github.com/f-lab-edu/MSG-lab/wiki/2%EC%9B%94-4%EC%A3%BC%EC%B0%A8-,-3%EC%9B%94-1%EC%A3%BC%EC%B0%A8">2월 4주차, 3월 1주차</a></h3></li>
 </ul>
 </details>
 
